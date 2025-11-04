@@ -66,7 +66,7 @@ fun QuizLogic(isLandscape: Boolean) {
     val mQuestionBank = listOf(
         Question(R.string.question_australia, true),
         Question(R.string.question_asia, true),
-        Question(R.string.question_africa, false),
+        Question(R.string.question_africa, true),
         Question(R.string.question_americas, true),
         Question(R.string.question_mideast, false),
         Question(R.string.question_oceans, true)
